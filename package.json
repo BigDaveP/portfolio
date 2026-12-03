@@ -11,12 +11,18 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "typegen": "sanity schema extract --force && sanity typegen generate"
   },
   "dependencies": {
+    "@sanity/orderable-document-list": "^3.0.0",
+    "@sanity/vision": "^6.27.0",
     "next": "^16.5.0",
+    "next-sanity": "^13.5.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "sanity": "^6.27.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
