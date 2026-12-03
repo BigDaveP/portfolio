@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Carte de partage — David Pigeon</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <style>
+    *{box-sizing:border-box}html,body{margin:0;background:#080f20;overflow:hidden}
+    .card{width:1200px;height:630px;position:relative;overflow:hidden;color:#f6f7fa;font-family:'Space Grotesk',sans-serif;background:#030a1c}
+    .portrait{position:absolute;inset:0 0 0 auto;height:100%;width:940px;object-fit:cover;object-position:47% 50%}
+    .shade{position:absolute;inset:0;background:linear-gradient(90deg,#030a1c 0%,#030a1ce8 20%,#030a1c18 57%,transparent 75%),linear-gradient(0deg,#030a1cdd,transparent 42%)}
+    .brand{position:absolute;top:42px;left:48px;display:flex;align-items:center;gap:15px;font-size:16px;font-weight:500;line-height:1.1}
+    .brand svg{width:43px;height:43px}.name{position:absolute;left:43px;top:151px;margin:0;font-size:131px;line-height:.88;font-weight:600;letter-spacing:-.04em}
+    .name span{display:block}.name span+span{color:#8caeff;margin-top:9px}
+    .role{position:absolute;bottom:88px;left:49px;font-size:23px;letter-spacing:-.025em;line-height:1.3;margin:0}
+    .note{position:absolute;left:49px;bottom:37px;font-size:13px;font-family:'IBM Plex Mono',monospace;letter-spacing:.02em;color:#b4c7ed;margin:0}
+    .corner{position:absolute;right:41px;bottom:40px;width:54px;height:54px;border-right:2px solid #8caeff;border-bottom:2px solid #8caeff}
+  </style>
+</head>
+<body>
+  <main class="card" aria-label="Carte Open Graph de David Pigeon">
+    <img class="portrait" src="assets/david-pigeon.webp" alt="Portrait de David Pigeon" width="1672" height="941">
+    <div class="shade"></div>
+    <div class="brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M6 30V6H26M34 14V34H14" stroke="currentColor" stroke-width="2.5"/><path d="M31 5h4v4h-4z" fill="#8caeff"/></svg><span>David<br>Pigeon</span></div>
+    <h1 class="name"><span>DAVID</span><span>PIGEON</span></h1>
+    <p class="role">Développeur web Fullstack</p>
+    <p class="note">DU E-COMMERCE AUX PRODUITS IA.</p>
+    <span class="corner" aria-hidden="true"></span>
+  </main>
+</body>
+</html>
