@@ -1,0 +1,278 @@
+[
+  {
+    "site": "https://bossini.ca",
+    "pageUrl": "https://bossini.ca/fr/a_propos",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/bossini-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture réutilisée du dépôt Techgods fourni par David.",
+    "source": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/bossini.webp",
+    "previewPath": "assets/previews/bossini.webm",
+    "previewSource": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/previews/bossini.webm"
+  },
+  {
+    "site": "https://quicknumbers.ai",
+    "pageUrl": "https://quicknumbers.ai/",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/quicknumbers-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture et visite vidéo enregistrées depuis le site réel, puis encodées en WebP et WebM VP8.",
+    "source": "https://quicknumbers.ai/",
+    "capturedOn": "2026-12-03",
+    "previewPath": "assets/previews/quicknumbers.webm",
+    "previewSource": "https://quicknumbers.ai/"
+  },
+  {
+    "site": "https://barcharlotte.ca/",
+    "pageUrl": "https://barcharlotte.ca/",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/barcharlotte-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture réutilisée du dépôt Techgods fourni par David.",
+    "source": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/charlotte.webp",
+    "previewPath": "assets/previews/charlotte.webm",
+    "previewSource": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/previews/charlotte.webm"
+  },
+  {
+    "site": "https://xpertise360.com",
+    "pageUrl": "https://xpertise360.com/fr",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/xpertise360-site.webp",
+    "width": 1440,
+    "height": 810,
+    "capturedOn": "2026-10-13",
+    "note": "Capture et visite vidéo enregistrées depuis le site réel, puis encodées en WebP et WebM VP8.",
+    "source": "https://xpertise360.com/fr",
+    "previewPath": "assets/previews/xpertise360.webm",
+    "previewSource": "https://xpertise360.com/fr"
+  },
+  {
+    "site": "https://hotey.ca",
+    "pageUrl": "https://hotey.ca/fr",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/hotey-site.webp",
+    "width": 1440,
+    "height": 810,
+    "capturedOn": "2026-10-13",
+    "note": "Capture et visite vidéo enregistrées depuis le site réel, puis encodées en WebP et WebM VP8.",
+    "source": "https://hotey.ca/fr",
+    "previewPath": "assets/previews/hotey.webm",
+    "previewSource": "https://hotey.ca/fr"
+  },
+  {
+    "site": "https://quickmessage.ai",
+    "pageUrl": "https://quickmessage.ai/",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/quickmessage-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture et visite vidéo enregistrées depuis le site réel, puis encodées en WebP et WebM VP8.",
+    "source": "https://quickmessage.ai/",
+    "capturedOn": "2026-12-03",
+    "previewPath": "assets/previews/quickmessage.webm",
+    "previewSource": "https://quickmessage.ai/"
+  },
+  {
+    "site": "https://steakavenue.com",
+    "pageUrl": "https://steakavenue.com/fr",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/steakavenue-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture réutilisée du dépôt Techgods fourni par David.",
+    "source": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/steak.webp",
+    "previewPath": "assets/previews/steak.webm",
+    "previewSource": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/previews/steak.webm"
+  },
+  {
+    "site": "https://aupetitchalet.com",
+    "pageUrl": "https://aupetitchalet.com/fr",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/aupetitchalet-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture réutilisée du dépôt Techgods fourni par David.",
+    "source": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/chalet.webp",
+    "previewPath": "assets/previews/chalet.webm",
+    "previewSource": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/previews/chalet.webm"
+  },
+  {
+    "site": "https://groupelimonade.com",
+    "pageUrl": "https://groupelimonade.com/fr",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/groupelimonade-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture réutilisée du dépôt Techgods fourni par David.",
+    "source": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/limonade.webp",
+    "previewPath": "assets/previews/limonade.webm",
+    "previewSource": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/previews/limonade.webm"
+  },
+  {
+    "site": "https://simonlaberge.com",
+    "pageUrl": "https://www.equipelaberge.com/en",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/simonlaberge-site.webp",
+    "width": 1440,
+    "height": 810,
+    "capturedOn": "2026-10-13",
+    "note": "Capture et visite vidéo enregistrées depuis le site réel, puis encodées en WebP et WebM VP8.",
+    "source": "https://www.equipelaberge.com/en",
+    "previewPath": "assets/previews/simonlaberge.webm",
+    "previewSource": "https://www.equipelaberge.com/en"
+  },
+  {
+    "site": "https://partenariatfiscal.ca",
+    "pageUrl": "https://partenariatfiscal.ca/",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/partenariatfiscal-site.webp",
+    "width": 1440,
+    "height": 810,
+    "capturedOn": "2026-10-13",
+    "note": "Capture et visite vidéo enregistrées depuis le site réel, puis encodées en WebP et WebM VP8.",
+    "source": "https://partenariatfiscal.ca/",
+    "previewPath": "assets/previews/partenariatfiscal.webm",
+    "previewSource": "https://partenariatfiscal.ca/"
+  },
+  {
+    "site": "https://lesavini.ca",
+    "pageUrl": "https://lesavini.com/",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/lesavini-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture réutilisée du dépôt Techgods fourni par David.",
+    "source": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/savini.webp",
+    "previewPath": "assets/previews/savini.webm",
+    "previewSource": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/previews/savini.webm"
+  },
+  {
+    "site": "https://importrama.com",
+    "pageUrl": "https://importrama.com/fr",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/importrama-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture réutilisée du dépôt Techgods fourni par David.",
+    "source": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/importrama.webp",
+    "previewPath": "assets/previews/importrama.webm",
+    "previewSource": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/previews/importrama.webm"
+  },
+  {
+    "site": "https://pouletroyal.com",
+    "pageUrl": "https://pouletroyal.com/fr",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/pouletroyal-site.webp",
+    "width": 1440,
+    "height": 810,
+    "note": "Capture réutilisée du dépôt Techgods fourni par David.",
+    "source": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/royal.webp",
+    "previewPath": "assets/previews/royal.webm",
+    "previewSource": "https://github.com/Techgods-ai/Techgods-Website/blob/main/dist/assets/previews/royal.webm"
+  },
+  {
+    "site": "https://papasandwich.ca/",
+    "pageUrl": "https://papasandwich.ca/",
+    "imageType": "Capture réelle du site",
+    "localPath": "assets/projects/papasandwich-site.webp",
+    "width": 1440,
+    "height": 810,
+    "capturedOn": "2026-10-13",
+    "note": "Capture et visite vidéo enregistrées depuis le site réel, puis encodées en WebP et WebM VP8.",
+    "source": "https://papasandwich.ca/",
+    "previewPath": "assets/previews/papasandwich.webm",
+    "previewSource": "https://papasandwich.ca/"
+  },
+  {
+    "name": "Go",
+    "localPath": "assets/logos/go.svg",
+    "source": "https://github.com/devicons/devicon/blob/master/icons/go/go-original-wordmark.svg",
+    "imageType": "Logo Devicon"
+  },
+  {
+    "name": "Angular",
+    "localPath": "assets/logos/angular.svg",
+    "source": "https://github.com/devicons/devicon/blob/master/icons/angular/angular-original.svg",
+    "imageType": "Logo Devicon"
+  },
+  {
+    "name": "Vue.js",
+    "localPath": "assets/logos/vuejs.svg",
+    "source": "https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg",
+    "imageType": "Logo Devicon"
+  },
+  {
+    "name": "Carte Open Graph — David Pigeon",
+    "localPath": "assets/og-david-pigeon.jpg",
+    "imageType": "Composition HTML/CSS avec le portrait fourni par David",
+    "source": "public/og-preview.html",
+    "portraitSource": "assets/david-pigeon.webp",
+    "width": 1200,
+    "height": 630,
+    "capturedOn": "2026-10-13"
+  },
+  {
+    "localPath": "assets/logos/strapi.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/16.39.0/icons/strapi.svg",
+    "imageType": "Logo Simple Icons (CC0)"
+  },
+  {
+    "localPath": "assets/logos/nx.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/16.39.0/icons/nx.svg",
+    "imageType": "Logo Simple Icons (CC0)"
+  },
+  {
+    "localPath": "assets/logos/shopify.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/16.39.0/icons/shopify.svg",
+    "imageType": "Logo Simple Icons (CC0)"
+  },
+  {
+    "localPath": "assets/logos/directus.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/16.39.0/icons/directus.svg",
+    "imageType": "Logo Simple Icons (CC0)"
+  },
+  {
+    "localPath": "assets/logos/turborepo.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/16.39.0/icons/turborepo.svg",
+    "imageType": "Logo Simple Icons (CC0)"
+  },
+  {
+    "localPath": "assets/logos/wordpress.svg",
+    "source": "https://github.com/simple-icons/simple-icons/blob/16.39.0/icons/wordpress.svg",
+    "imageType": "Logo Simple Icons (CC0)"
+  },
+  {
+    "localPath": "assets/logos/payloadcms.svg",
+    "source": "https://github.com/devicons/devicon/blob/v2.18.0/icons/payloadcms/payloadcms-original.svg",
+    "imageType": "Logo Devicon"
+  },
+  {
+    "localPath": "assets/logos/sanity.svg",
+    "source": "https://github.com/devicons/devicon/blob/v2.18.0/icons/sanity/sanity-original.svg",
+    "imageType": "Logo Devicon"
+  },
+  {
+    "localPath": "assets/logos/pnpm.svg",
+    "source": "https://github.com/devicons/devicon/blob/v2.18.0/icons/pnpm/pnpm-original.svg",
+    "imageType": "Logo Devicon"
+  },
+  {
+    "localPath": "assets/logos/hydrogen.svg",
+    "source": "https://github.com/Shopify/hydrogen/blob/main/.github/images/hydrogen-logo.svg",
+    "imageType": "Logo officiel Hydrogen (marque extraite)"
+  },
+  {
+    "localPath": "assets/logos/lightspeed.svg",
+    "source": "https://www.lightspeedhq.com/favicon.svg",
+    "imageType": "Logo officiel Lightspeed (favicon du site)"
+  },
+  {
+    "name": "Tailwind CSS",
+    "localPath": "assets/logos/tailwindcss.svg",
+    "source": "https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg",
+    "imageType": "Logo Devicon"
+  }
+]
