@@ -16,7 +16,7 @@ Présenter les projets et les compétences de David Pigeon, développeur web Ful
 
 ## Positioning
 
-David intervient en design, développement, R&D et gestion de projet, seul ou en équipe. Les contributions et designs fournis sont précisés pour chaque projet dans lib/projects.ts. Il explore des technologies pour améliorer sa productivité et celle de son équipe. Accroche : « Du e-commerce aux produits IA. » Ton direct et concret; éviter les formules génériques sur la passion et le métier, rejetées par David.
+David intervient en design, développement, R&D et gestion de projet, seul ou en équipe. Les contributions et designs fournis sont précisés pour chaque projet dans Sanity (champ Collaboration). Il explore des technologies pour améliorer sa productivité et celle de son équipe. Accroche : « Du e-commerce aux produits IA. » Ton direct et concret; éviter les formules génériques sur la passion et le métier, rejetées par David.
 
 ## Capabilities and Constraints
 
@@ -35,7 +35,7 @@ Nom : David Pigeon. Ton français intéressant et naturel. Préserver le portrai
 
 ## Evidence on Hand
 
-- 15 projets fournis par David : données dans lib/projects.ts, provenance dans asset-sources.json.
+- 15 projets fournis par David : contenu, captures, aperçus vidéo et logos du stack gérés dans Sanity (Studio sur /studio); provenance d’origine dans asset-sources.json.
 - Portrait : public/assets/david-pigeon.webp, issu de sa dernière image jointe.
 - Pas de témoignages ni de mesures de résultats fournis.
 
