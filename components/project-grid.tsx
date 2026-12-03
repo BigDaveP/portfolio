@@ -1,8 +1,8 @@
 'use client';
 
 import {useCallback,useEffect,useMemo,useRef,useState} from 'react';
-import type {Dictionary,Locale} from '@/lib/i18n';
-import {projects,type ProjectFilter} from '@/lib/projects';
+import type {Project,ProjectFilter} from '@/lib/content';
+import type {Dictionary} from '@/lib/i18n';
 import {getSectionMotion} from '@/lib/motion';
 import {ArrowIcon} from './icons';
 import {ProjectCard,type PreviewControls} from './project-card';
@@ -13,16 +13,16 @@ const COLLAPSED_COUNT=6;
 const isFilter=(value:string|null):value is Filter=>FILTERS.includes(value as Filter);
 const pad=(value:number)=>String(value).padStart(2,'0');
 
-interface ActivePreview{name:string;explicit:boolean}
+interface ActivePreview{id:string;explicit:boolean}
 
-export function ProjectGrid({locale,copy}:{locale:Locale;copy:Dictionary['projects']}){
+export function ProjectGrid({projects,copy}:{projects:Project[];copy:Dictionary['projects']}){
   const [filter,setFilter]=useState<Filter>('all');
   const [expanded,setExpanded]=useState(false);
   const [active,setActive]=useState<ActivePreview|null>(null);
   const gridRef=useRef<HTMLDivElement>(null);
   const hoverRef=useRef<()=>boolean>(()=>false);
 
-  const visibleProjects=useMemo(()=>projects.filter(project=>filter==='all'||project.filter===filter),[filter]);
+  const visibleProjects=useMemo(()=>projects.filter(project=>filter==='all'||project.filter===filter),[projects,filter]);
   const shown=expanded?visibleProjects.length:Math.min(COLLAPSED_COUNT,visibleProjects.length);
 
   // A shared link opens the same selection (?filter=…).
@@ -71,11 +71,11 @@ export function ProjectGrid({locale,copy}:{locale:Locale;copy:Dictionary['projec
   }
 
   const stop=useCallback(()=>setActive(null),[]);
-  const controlsFor=(name:string):PreviewControls=>({
-    active:active?.name===name,
-    explicit:active?.name===name&&active.explicit,
+  const controlsFor=(id:string):PreviewControls=>({
+    active:active?.id===id,
+    explicit:active?.id===id&&active.explicit,
     canHover:()=>hoverRef.current(),
-    start:(explicit:boolean)=>setActive({name,explicit}),
+    start:(explicit:boolean)=>setActive({id,explicit}),
     stop
   });
 
@@ -90,7 +90,7 @@ export function ProjectGrid({locale,copy}:{locale:Locale;copy:Dictionary['projec
       </div>
       <div id="project-grid" ref={gridRef} className="project-grid" data-expanded={expanded}>
         {visibleProjects.map(project=>(
-          <ProjectCard key={project.name} project={project} locale={locale} labels={copy.card} preview={controlsFor(project.name)}/>
+          <ProjectCard key={project.id} project={project} labels={copy.card} preview={controlsFor(project.id)}/>
         ))}
       </div>
       <div className="project-bottom">

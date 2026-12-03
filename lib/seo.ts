@@ -1,7 +1,6 @@
 import type {Metadata} from 'next';
 import {getDictionary,localePath,locales,type Locale} from './i18n';
-import {projects} from './projects';
-import {stack} from './stack';
+import type {Project,StackGroup} from './content';
 import {EMAIL,GITHUB_URL,LINKEDIN_URL,OG_IMAGE,PERSON_NAME,absoluteUrl,siteOrigin} from './site';
 
 const htmlLang:Record<Locale,string>={fr:'fr-CA',en:'en-CA'};
@@ -44,13 +43,14 @@ export function buildMetadata(locale:Locale):Metadata{
 }
 
 // schema.org graph: the person, the site, this page and the projects it shows.
-export function buildJsonLd(locale:Locale,origin=siteOrigin()){
+export function buildJsonLd(locale:Locale,content:{projects:Project[];stack:StackGroup[]},origin=siteOrigin()){
+  const {projects,stack}=content;
   const t=getDictionary(locale);
   const home=absoluteUrl('/',origin);
   const pageUrl=absoluteUrl(localePath[locale],origin);
   const personId=`${home}#person`;
   const websiteId=`${home}#website`;
-  const technologies=stack.flatMap(group=>group.items.map(item=>item.name));
+  const technologies=stack.flatMap(group=>group.technologies.map(tech=>tech.name));
   return{
     '@context':'https://schema.org',
     '@graph':[
@@ -98,9 +98,9 @@ export function buildJsonLd(locale:Locale,origin=siteOrigin()){
               '@type':'CreativeWork',
               name:project.name,
               url:project.url,
-              image:absoluteUrl(project.image,origin),
-              genre:project[locale].category,
-              description:project[locale].role,
+              image:project.image.url,
+              genre:project.category,
+              description:project.role,
               creator:{'@id':personId}
             }
           }))

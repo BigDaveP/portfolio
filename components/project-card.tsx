@@ -2,8 +2,9 @@
 
 import Image from 'next/image';
 import {useEffect,useRef,useState} from 'react';
-import type {Dictionary,Locale} from '@/lib/i18n';
-import type {Project} from '@/lib/projects';
+import type {Project} from '@/lib/content';
+import type {Dictionary} from '@/lib/i18n';
+import {sanityImageLoader} from '@/lib/sanity-image';
 import {ArrowIcon,PlayIcon,StopIcon} from './icons';
 
 type CardLabels=Dictionary['projects']['card'];
@@ -20,8 +21,7 @@ export interface PreviewControls{
 const hostOf=(url:string)=>new URL(url).hostname.replace('www.','');
 
 // One card per project. Its silent site tour (WebM) loads only on demand, and only one plays at a time.
-export function ProjectCard({project,locale,labels,preview}:{project:Project;locale:Locale;labels:CardLabels;preview:PreviewControls}){
-  const copy=project[locale];
+export function ProjectCard({project,labels,preview}:{project:Project;labels:CardLabels;preview:PreviewControls}){
   const videoRef=useRef<HTMLVideoElement>(null);
   const mediaRef=useRef<HTMLDivElement>(null);
   const suppressHover=useRef(false);
@@ -53,7 +53,7 @@ export function ProjectCard({project,locale,labels,preview}:{project:Project;loc
   const playing=active&&state==='playing';
   const name=project.name;
   const buttonLabel=playing?`${labels.stop} ${name}`:state==='error'?`${labels.retryPreview} ${name}`:`${labels.preview} ${name}`;
-  const imageClass=project.screenshot?'screenshot':project.contain?'contain':'';
+  const imageClass=project.display==='cover'?'':project.display;
 
   return(
     <article
@@ -74,7 +74,7 @@ export function ProjectCard({project,locale,labels,preview}:{project:Project;loc
       >
         <a className="project-image-link" href={project.url} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">
           <div className={`project-image ${imageClass}`}>
-            <Image src={project.image} alt={copy.alt} width={1440} height={810} sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw"/>
+            <Image loader={sanityImageLoader} src={project.image.url} alt={project.image.alt} width={project.image.width} height={project.image.height} sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw"/>
             <video ref={videoRef} className="project-film" muted loop playsInline preload="none" aria-hidden="true" tabIndex={-1}/>
           </div>
         </a>
@@ -93,8 +93,8 @@ export function ProjectCard({project,locale,labels,preview}:{project:Project;loc
         </button>
       </div>
       <a className="project-caption-link" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`${project.name}, ${labels.open}`}>
-        <div className="project-info"><h3>{project.name}</h3><span className="project-type mono">{copy.category}</span></div>
-        <div className="project-contribution"><p>{copy.role}</p>{copy.collaboration?<span>{copy.collaboration}</span>:null}</div>
+        <div className="project-info"><h3>{project.name}</h3><span className="project-type mono">{project.category}</span></div>
+        <div className="project-contribution"><p>{project.role}</p>{project.collaboration?<span>{project.collaboration}</span>:null}</div>
         <div className="project-caption mono"><span>{hostOf(project.url)}</span><span className="project-visit">{labels.visit} <ArrowIcon/></span></div>
       </a>
     </article>

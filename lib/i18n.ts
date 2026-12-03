@@ -86,17 +86,6 @@ const fr={
     meta:['Mes outils au quotidien','Toujours en exploration.'],
     title:['Le bon outil.','Pour la bonne idée'],
     lead:'Je m’adapte aux langages et aux frameworks de chaque projet, y compris à un environnement technique déjà en place. Voici les outils avec lesquels je travaille.',
-    groups:{
-      languages:['LANGAGES','Les fondations.'],
-      frontend:['FRONT-END','L’expérience.'],
-      cms:['CMS','Le contenu.'],
-      commerce:['E-COMMERCE','La vente.'],
-      backend:['BACK-END','Le moteur.'],
-      sql:['BASES DE DONNÉES SQL','La structure.'],
-      nosql:['NOSQL & CACHE','La souplesse.'],
-      monorepo:['MONOREPOS','L’organisation.']
-    },
-    badges:{daily:'Au quotidien',main:'Principal',headless:'Headless',nosql:'NoSQL',cache:'Cache',workspaces:'Workspaces'}
   },
   philosophy:{
     kicker:'CE QUI ME FAIT AVANCER',
@@ -204,17 +193,6 @@ const en:Dictionary={
     meta:['My everyday tools','Always exploring.'],
     title:['The right tool.','For the right idea'],
     lead:'I adapt to the languages and frameworks of each project, including a technical environment that is already in place. These are the tools I work with.',
-    groups:{
-      languages:['LANGUAGES','Foundations.'],
-      frontend:['FRONT-END','The experience.'],
-      cms:['CMS','Content.'],
-      commerce:['E-COMMERCE','Commerce.'],
-      backend:['BACK-END','The engine.'],
-      sql:['SQL DATABASES','Structure.'],
-      nosql:['NOSQL & CACHE','Flexibility.'],
-      monorepo:['MONOREPOS','Organization.']
-    },
-    badges:{daily:'Daily',main:'Main',headless:'Headless',nosql:'NoSQL',cache:'Cache',workspaces:'Workspaces'}
   },
   philosophy:{
     kicker:'WHAT DRIVES ME',

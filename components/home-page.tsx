@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import {getDictionary,type Locale} from '@/lib/i18n';
 import {EMAIL,GITHUB_URL,LINKEDIN_URL} from '@/lib/site';
-import {stack} from '@/lib/stack';
+import {getProjects,getStack} from '@/lib/content';
 import {ContactForm} from './contact-form';
 import {BrandSymbol,EnvelopeIcon,GitHubIcon,LinkedInIcon} from './icons';
 import {PageEffects} from './page-effects';
@@ -38,14 +38,15 @@ function HeroName(){
   );
 }
 
-export function HomePage({locale}:{locale:Locale}){
+export async function HomePage({locale}:{locale:Locale}){
   const t=getDictionary(locale);
+  const [projects,stack]=await Promise.all([getProjects(locale),getStack(locale)]);
   const year=new Date().getFullYear();
   const marquee=t.marquee.map(word=><span key={word}>{word} <b>/</b> </span>);
 
   return(
     <>
-      <StructuredData locale={locale}/>
+      <StructuredData locale={locale} projects={projects} stack={stack}/>
       <a className="skip-link" href="#apropos">{t.nav.skip}</a>
       <div className="scroll-progress" aria-hidden="true"/>
       <SiteHeader locale={locale} nav={t.nav}/>
@@ -91,7 +92,7 @@ export function HomePage({locale}:{locale:Locale}){
               <span className="mono">{t.projects.kinds}</span>
             </div>
           </div>
-          <ProjectGrid locale={locale} copy={t.projects}/>
+          <ProjectGrid projects={projects} copy={t.projects}/>
         </section>
 
         <section className="expertise section-pad" id="expertises">
@@ -107,14 +108,14 @@ export function HomePage({locale}:{locale:Locale}){
           <div className="section-heading"><MotionHeading lines={t.stack.title} accent="."/><p>{t.stack.lead}</p></div>
           <div className="stack-groups">
             {stack.map(group=>(
-              <div key={group.key} className="stack-row reveal">
-                <div className="stack-label"><span className="mono">{t.stack.groups[group.key][0]}</span><h3>{t.stack.groups[group.key][1]}</h3></div>
+              <div key={group.id} className="stack-row reveal">
+                <div className="stack-label"><span className="mono">{group.label}</span><h3>{group.title}</h3></div>
                 <div className="tech-list">
-                  {group.items.map(tech=>(
-                    <div key={tech.name} className="tech">
+                  {group.technologies.map(tech=>(
+                    <div key={tech.id} className="tech">
                       {/* eslint-disable-next-line @next/next/no-img-element -- tiny SVG logos, nothing to optimize */}
-                      <img src={`/assets/logos/${tech.logo}.svg`} alt="" width={46} height={46} loading="lazy" decoding="async"/>
-                      <span>{tech.name}{tech.badge?<> <small>{t.stack.badges[tech.badge]}</small></>:null}</span>
+                      <img src={tech.logo} alt="" width={46} height={46} loading="lazy" decoding="async"/>
+                      <span>{tech.name}{tech.note?<> <small>{tech.note}</small></>:null}</span>
                     </div>
                   ))}
                 </div>
